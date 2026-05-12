@@ -1,0 +1,196 @@
+{
+  "header": {
+    "product": "Product",
+    "howItWorks": "How it works",
+    "metrics": "Metrics",
+    "pricing": "Pricing",
+    "faq": "FAQ",
+    "downloadApp": "Download app",
+    "viewDemo": "View demo"
+  },
+  "hero": {
+    "title": "Clear signals. Disciplined decisions.",
+    "subtitle": "Receive real-time alerts with entry levels, SL/TP and a metrics panel to evaluate your consistency.",
+    "downloadApp": "Download app",
+    "viewDemo": "View demo",
+    "riskWarning": "Trading in markets involves risk. Lord Signal does not guarantee results."
+  },
+  "tour": {
+    "badge": "Product Tour",
+    "title": "Interactive experience",
+    "subtitle": "Discover how Lord Signal simplifies your trading day with intuitive tools.",
+    "feature1": "Real-time signals with detailed SL/TP levels.",
+    "feature2": "Smart risk calculator for every setup.",
+    "feature3": "Advanced performance analytics and consistency metrics.",
+    "cta": "Start trading"
+  },
+  "socialProof": {
+    "badges": {
+      "fastAlerts": "Fast Alerts",
+      "levels": "SL/TP Levels",
+      "history": "History",
+      "metrics": "Metrics",
+      "premium": "Premium"
+    },
+    "title": "Built for traders by traders",
+    "description": "We understand the market. That's why we built the tool we wanted to use: fast, structured, and professional.",
+    "assets": {
+      "badge": "Verified Assets",
+      "title": "Trade with transparency",
+      "description": "All our signals are backed by analysis and history. No hype, just discipline."
+    }
+  },
+  "whyLordSignal": {
+    "title": "Designed to trade with method, not emotion.",
+    "description": "Lord Signal helps you execute a plan: clear signals, defined levels, and tools to review your performance with more focus and less noise."
+  },
+  "howItWorks": {
+    "title": "In 3 steps",
+    "step1": {
+      "title": "Receive the alert",
+      "description": "Instant push notification with the asset and context."
+    },
+    "step2": {
+      "title": "Review levels",
+      "description": "Defined Entry, Stop Loss, and Take Profit for more precise management."
+    },
+    "step3": {
+      "title": "Execute your plan and measure",
+      "description": "Save the history and review metrics to improve your discipline."
+    }
+  },
+  "features": {
+    "title": "Everything you need in one single app",
+    "alertPush": {
+      "title": "Instant push alerts",
+      "description": "To react on time without being glued to the screen."
+    },
+    "slTpSignals": {
+      "title": "Signals with SL/TP levels",
+      "description": "Clear structure to control risk and targets."
+    },
+    "setupDetail": {
+      "title": "Signal detail (full setup)",
+      "description": "Price, direction, notes, and plan criteria."
+    },
+    "historyTracking": {
+      "title": "History and tracking",
+      "description": "Review past signals and learn from your execution."
+    },
+    "consistencyMetrics": {
+      "title": "Consistency metrics",
+      "description": "Visualize your performance and evolution with data."
+    },
+    "premiumDark": {
+      "title": "Dark mode and premium experience",
+      "description": "Clean, modern, and comfortable design for everyday use."
+    }
+  },
+  "metrics": {
+    "title": "Metrics to improve, not to brag.",
+    "description": "Track your progress with clear indicators: performance, consistency, and risk management.",
+    "noHype": "No hype. No promises. Just data.",
+    "disclaimer": "Lord Signal is not financial advice. Trading involves risk.",
+    "winrate": { "label": "Win Rate" },
+    "riskReward": { "label": "Avg Risk/Reward" },
+    "signals": { "label": "Signals Executed" }
+  },
+  "gallery": {
+    "title": "An experience that feels professional",
+    "subtitle": "Screens designed to read fast, decide calmly, and execute with order."
+  },
+  "pricing": {
+    "title": "Simple plans. Real value.",
+    "subtitle": "Choose the plan that fits your pace. Change or cancel anytime.",
+    "monthly": "Monthly",
+    "yearly": "Yearly",
+    "billedEvery": "Billed every",
+    "save": "SAVE",
+    "popular": "Popular",
+    "bestValue": "Best Value",
+    "starter": {
+      "name": "Starter",
+      "description": "To start with structure",
+      "cta": "Start",
+      "features": [
+        "Real-time signals",
+        "Push notifications",
+        "30-day history",
+        "Standard support"
+      ]
+    },
+    "pro": {
+      "name": "Pro",
+      "description": "To trade with consistency",
+      "cta": "Choose Pro",
+      "features": [
+        "Everything in Starter",
+        "Full history",
+        "Custom alerts",
+        "Priority support",
+        "Advanced stats"
+      ]
+    },
+    "elite": {
+      "name": "Elite",
+      "description": "For maximum experience",
+      "cta": "Go Elite",
+      "features": [
+        "Everything in Pro",
+        "Exclusive VIP signals",
+        "Weekly analysis",
+        "1-on-1 sessions",
+        "VIP Support 4-8h"
+      ]
+    },
+    "viewAllFeatures": "View all features",
+    "disclaimer": "Results depend on your risk management and discipline."
+  },
+  "testimonials": {
+    "title": "What our members say",
+    "subtitle": "Join thousands of traders who have found discipline with Lord Signal.",
+    "items": [
+      {
+        "name": "Carlos M.",
+        "role": "Pro Member",
+        "quote": "It helped me stop improvising. The signals come with structure and that changes everything."
+      },
+      {
+        "name": "Ana S.",
+        "role": "Trader",
+        "quote": "The best thing is the history and the metrics. I could see where I was going wrong."
+      },
+      {
+        "name": "Miguel T.",
+        "role": "Elite Member",
+        "quote": "Clean, fast, and no noise. It feels like a serious app."
+      }
+    ]
+  },
+  "faq": {
+    "q1": "Do signals guarantee profits?",
+    "a1": "No. Trading involves risk. Lord Signal provides you with structure and information to execute with method.",
+    "q2": "What does a signal include?",
+    "a2": "Asset, direction, zone/entry, and SL/TP levels (depending on configuration), plus setup notes.",
+    "q3": "How do I receive the alerts?",
+    "a3": "By push notifications on your phone and inside the app.",
+    "q4": "Can I cancel anytime?",
+    "a4": "Yes, you can change or cancel your plan according to the platform's policy.",
+    "q5": "Is it financial advice?",
+    "a5": "No. Lord Signal is an informational/educational tool. You decide how to trade."
+  },
+  "ctaFinal": {
+    "title": "Trade with discipline. Measure your progress. Improve over time.",
+    "subtitle": "Download Lord Signal and turn signals into a system: clarity, controlled risk, and metrics.",
+    "downloadApp": "Download app",
+    "viewDemo": "View demo",
+    "riskNote": "Trading in financial markets involves risk. No results are guaranteed."
+  },
+  "downloadModal": {
+    "title": "Download Lord Signal",
+    "chooseDevice": "Choose your device",
+    "appStore": "App Store (iOS)",
+    "googlePlay": "Google Play (Android)",
+    "availableOn": "Available for iOS and Android."
+  }
+}
